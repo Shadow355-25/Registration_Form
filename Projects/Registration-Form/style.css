@@ -1,0 +1,77 @@
+body{
+  background-color: rgb(106, 120, 121);
+  align-items: center;
+  cursor: no-drop;
+}
+.container,head{
+  margin: auto;
+  width: 450px;
+  padding: 20px;
+  word-spacing: 20%;
+  background-color: grey;
+  align-items: center;
+  border: 1px soild #add;
+  box-shadow: 0 0 8px rgb(58, 53, 53);
+  cursor: pointer;
+}
+
+label,h2{ font-family:cursive;
+  align-content: center;
+color:rgb(227, 241, 95);
+}
+
+input[type=text],
+input[type=password],
+input[type=tel],
+input[type=range],
+input[type=email],
+input[type=file],
+input[type=url]{
+  width: 90%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  cursor:grabbing
+}
+input[type=range]{
+  width: 80%;
+  margin-bottom: 15px;
+}
+
+input:hover{
+  border: 2px solid #4CAF50;
+  background-color: #0f0f0f;
+  color:bisque;
+  font-weight: 10%;
+}
+.buttons{
+  text-align: center;
+}
+
+input[type=submit],
+input[type=reset]{
+  background-color: rgb(138, 139, 199);
+  color: black;
+  border: none;
+  padding: 10px 18px;
+  margin: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+input[type=submit]:hover{
+  background-color: rgb(47, 199, 47);
+  color: whitesmoke;
+}
+input[type=reset]:hover{
+  background-color: rgb(214, 22, 22);
+  color: whitesmoke;
+}
+.login{
+  a{
+    text-decoration: none;
+  }
+  font-size: 19px;
+  text-align: right;
+  margin-top: 0%;
+  margin-bottom: 50px;
+}

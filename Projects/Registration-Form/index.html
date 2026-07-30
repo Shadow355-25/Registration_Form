@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Registration_Form</title>
+  </head>
+
+  <body>
+    <div class="container">
+    <div class="head"><h2>Registration Form</h2></div>
+      <form action="message.html"  onsubmit="return tovalidate();">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" placeholder="Enter name" required><br>
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" placeholder="Enter password"
+          required><br>
+        <label for="confirm">Confirm Password:</label><br>
+        <input type="password" id="confirm" 
+          placeholder="Confirm password" required><br>
+        <label for="email">Email:</label><br>
+        <input type="email" placeholder="Enter Email" required><br>
+        <label for="tel">Contact:</label><br>
+        <input type="tel" id="tel" pattern="[0-9]{10}" maxlength="10" placeholder="Enter phone no" max="10" required> <br>
+        <label for="range">Skill Range:</label><br>
+        <input type="range" id="range"><br>
+        <div>
+          <label for="Gender">Gender:</label><br>
+          <input type="radio" name="gender" id="male">
+          <label for="male">Male</label>
+          <input type="radio" name="gender" id="female">
+          <label for="female">Female</label>
+          <input type="radio" name="gender" id="other">
+          <label for="other">Other</label>
+        </div>
+        <label for="url">Paste URL:</label><br>
+        <input type="url" id="url" placeholder="link/url/.." required><br>
+        <label for="file">Resume:</label> <br>
+        <input type="file" id="file" required><br><br>
+        <div class="login">
+          <h5>already registred? : <a href="../Login_Form/login.html">LOGIN</a></h5>
+        </div>
+        <div class="buttons">
+          <input type="submit" value="submit">
+          <input type="reset" value="reset">
+        </div>
+      </form>
+    </div>
+    <script>
+
+      function tovalidate(){
+              const password = document.getElementById('password').value;
+      const confirmPassword = document.getElementById('confirm').value;
+        if (password !== confirmPassword){
+          alert('confirm password should be same as password given');
+          return false;
+        }
+        return true;
+      }
+    </script>
+  </body>
+
+</html>
